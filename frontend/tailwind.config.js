@@ -10,6 +10,9 @@ module.exports = {
       colors: {
         // Hier wird die CSS-Variable auf einen Tailwind-Namen gemappt
         primary: 'var(--color-primary)',
+        primaryBorder: 'var(--color-primary-border)',
+        primaryBody: 'var(--color-primary-body)',
+        primaryBodyBorder: 'var(--color-primary-body-border)',
         text: 'var(--color-text)',
       },
     },
@@ -30,7 +33,10 @@ module.exports = {
           '--color-text': '#ffffff',
         },
         '[data-theme="forest"]': {
-          '--color-primary': '#eab23d',
+          '--color-primary': '#fcf4d9',
+          '--color-primary-border': '#e7c983',
+          '--color-primary-body': '#fdf6e9',
+          '--color-primary-body-border': '#f0dcc5',
           '--color-secondary': '#E9C46A',
           '--color-text': '#264653',
         },
